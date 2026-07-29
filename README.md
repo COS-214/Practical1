@@ -6,12 +6,12 @@ First practical for COS 214 (Design Patterns). We were given a task to implement
 
 
 
-# **Cloning the repository**
+# *Cloning the repository*
 ```bash
 git clone https://github.com/COS-214/Practical1 
 ```
 
-# **Moving into the repository**
+# *Moving into the repository*
 ```bash
 cd Practical1 
 ```
