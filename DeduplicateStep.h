@@ -5,8 +5,9 @@
 
 class DeduplicateStep : public Transformation {
     public:
-     Transformation* clone();
-     vector<string> apply(vector<string>);
+        DeduplicateStep();
+        Transformation* clone();
+        vector<string> apply(vector<string>);
 };
 
 #endif

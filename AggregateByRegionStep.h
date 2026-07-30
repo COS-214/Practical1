@@ -5,8 +5,9 @@
 
 class AggregateByRegionStep : public Transformation {
     public:
-     Transformation* clone();
-     vector<string> apply(vector<string>);
+        AggregateByRegionStep();
+        Transformation* clone();
+        vector<string> apply(vector<string>);
 };
 
 #endif

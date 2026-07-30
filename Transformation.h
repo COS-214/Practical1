@@ -14,7 +14,7 @@ class Transformation {
      virtual Transformation* clone() =0;
      virtual vector<string> apply(vector<string>) =0;
      string getName() const;
-     virtual ~Transformation();
+     virtual ~Transformation() = default;
 };
 
 #endif
