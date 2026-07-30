@@ -5,7 +5,8 @@
 
 class RestApiConnector : public Connector {
     public:
-     vector<string> extract();
+        RestApiConnector();
+        vector<string> extract() override;
 };
 
 #endif

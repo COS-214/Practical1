@@ -5,8 +5,8 @@
 
 class ConnectorFactory {
     public:
-     virtual Connector* createConnect();
-     virtual ~ConnectorFactory();
+        virtual Connector* createConnect() = 0;
+        virtual ~ConnectorFactory() = default;
 };
 
 #endif

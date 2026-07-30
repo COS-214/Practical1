@@ -6,6 +6,7 @@
 class CsvFactory : public ConnectorFactory {
     public:
      Connector* createConnect();
+     ~CsvFactory();
 };
 
 #endif

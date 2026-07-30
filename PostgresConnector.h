@@ -2,10 +2,12 @@
 #define POSTGRES_CONNECTOR_H
 
 #include "Connector.h"
+\
 
 class PostgresConnector : public Connector {
     public:
-     vector<string> extract();
+        PostgresConnector();
+        vector<string> extract() override;
 };
 
 #endif

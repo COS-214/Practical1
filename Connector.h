@@ -11,7 +11,7 @@ class Connector {
      string source;
     public:
      Connector(string);
-     virtual ~Connector();
+     virtual ~Connector() = default;
      virtual vector<string> extract() =0;
      string getSource() const;
 };

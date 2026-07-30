@@ -2,6 +2,7 @@
 #define REST_APT_FACTORY_H
 
 #include "ConnectorFactory.h"
+#include "RestApiConnector.h"
 
 class RestApiFactory : public ConnectorFactory {
     public:

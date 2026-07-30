@@ -5,7 +5,8 @@
 
 class CsvConnector : public Connector {
     public:
-     vector<string> extract();
+        CsvConnector();
+        vector<string> extract() override;
 };
 
 #endif
