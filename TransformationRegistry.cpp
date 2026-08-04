@@ -1,4 +1,4 @@
-#include "TransformationRegistry.h"
+et#include "TransformationRegistry.h"
 
 TransformationRegistry::TransformationRegistry() {}
 
@@ -20,7 +20,7 @@ Transformation *TransformationRegistry::create(string key)
 TransformationRegistry::~TransformationRegistry()
 {   
     for (auto prototype : prototypes) {
-        prototype.second;
+        delete prototype.second;
         std::cout << "TransformationRegistry - Destructor works properly\n";
     }
 }
